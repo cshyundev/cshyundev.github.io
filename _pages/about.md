@@ -11,8 +11,8 @@ redirect_from:
 
 <div class="about-item" style="margin-bottom: 2.5em; padding: 1.5em; border-left: 4px solid #27ae60; background: linear-gradient(to right, #f8f9fa 0%, #ffffff 100%); border-radius: 4px;">
   <p style="font-size: 1.05em; line-height: 1.7; color: #2c3e50; margin: 0;">
-    <span class="lang-en">Hi there! I'm a robotics researcher at <a href="https://www.lge.co.kr/company/info/mission" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">LG Electronics</a> HS Company, working on Computer Vision, 3D Reconstruction, and Neural Radiance Fields (NeRF). Lately, I've been diving into LLM/VLM and AI Agent research — exploring how these technologies can make robots smarter and more capable in real-world settings. I hold a B.S. in Computer Science (double major in Mathematics) and an M.S. in Computer Vision, both from <a href="https://www.hanyang.ac.kr/web/eng" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">Hanyang University</a>, where I worked in <a href="https://sites.google.com/view/snu-rvlab/people?authuser=0" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">Professor Jongwoo Lim</a>'s lab. Always happy to chat about new ideas or potential collaborations — feel free to reach out!</span>
-    <span class="lang-ko">안녕하세요, <a href="https://www.lge.co.kr/company/info/mission" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">LG전자</a> HS 본부에서 연구원으로 일하고 있습니다. 컴퓨터 비전, 3D Reconstruction, NeRF를 주로 연구해 왔고, 요즘은 LLM/VLM과 AI 에이전트가 로봇에 어떻게 접목될 수 있는지에 관심이 많습니다. <a href="https://www.hanyang.ac.kr/web/www" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">한양대학교</a> 컴퓨터공학과를 졸업하고 동 대학원에서 컴퓨터 비전을 전공했으며, <a href="https://sites.google.com/view/snu-rvlab/people?authuser=0" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">임종우 교수님</a> 연구실에서 공부했습니다. 새로운 아이디어나 협업 제안은 언제든 환영합니다!</span>
+    <span class="lang-en">Hi there! I'm a robotics specialist at <a href="https://www.lge.co.kr/company/info/mission" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">LG Electronics</a>. Since September 2026, I've been working in the Robotics Business Center, building a data flywheel for robot foundation models (RFM) and developing robotics data refinement technologies. My background is in Computer Vision, 3D Reconstruction, and Visual SLAM. I hold a B.S. in Computer Science (double major in Mathematics) and an M.S. in Computer Vision, both from <a href="https://www.hanyang.ac.kr/web/eng" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">Hanyang University</a>, where I worked in <a href="https://sites.google.com/view/snu-rvlab/people?authuser=0" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">Professor Jongwoo Lim</a>'s lab. Always happy to chat about new ideas or potential collaborations — feel free to reach out!</span>
+    <span class="lang-ko">안녕하세요, <a href="https://www.lge.co.kr/company/info/mission" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">LG전자</a> 로보틱스사업센터에서 일하고 있습니다. 2026년 9월부터 robot foundation model(RFM)을 위한 data flywheel 구축과 로보틱스 데이터 정제기술 연구개발을 맡고 있습니다. 컴퓨터 비전, 3D Reconstruction, Visual SLAM을 주로 연구해 왔습니다. <a href="https://www.hanyang.ac.kr/web/www" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">한양대학교</a> 컴퓨터공학과를 졸업하고 동 대학원에서 컴퓨터 비전을 전공했으며, <a href="https://sites.google.com/view/snu-rvlab/people?authuser=0" target="_blank" style="color: #3498db; text-decoration: none; font-weight: 500;">임종우 교수님</a> 연구실에서 공부했습니다. 새로운 아이디어나 협업 제안은 언제든 환영합니다!</span>
   </p>
 </div>
 
@@ -23,7 +23,7 @@ redirect_from:
 <div class="skills-item" style="margin-bottom: 2.5em; padding: 1.5em; border-left: 4px solid #16a085; background: linear-gradient(to right, #f8f9fa 0%, #ffffff 100%); border-radius: 4px;">
   <div style="margin-bottom: 1em;">
     <strong style="color: #2c3e50; font-size: 1.05em;"><span class="lang-en">Domains:</span><span class="lang-ko">분야:</span></strong>
-    <span style="color: #495057; margin-left: 0.5em;">Computer Vision, 3D Reconstruction, Visual SLAM, NeRF, AI Agent</span>
+    <span style="color: #495057; margin-left: 0.5em;">Computer Vision, 3D Reconstruction, Visual SLAM, NeRF, AI Agent, Robot Foundation Models, Robotics Data</span>
   </div>
 
   <div style="margin-bottom: 1em;">
@@ -170,18 +170,30 @@ redirect_from:
 <div class="experience-item">
   <div class="experience-header">
     <div class="job-title">Specialist</div>
+    <div class="company-info">LG Electronics, Robotics Business Center, Seoul, South Korea</div>
+    <div class="date-range">September 2026 – Present</div>
+  </div>
+  <ul>
+    <li><span class="lang-en">Building a data flywheel for robot foundation models (RFM)</span><span class="lang-ko">Robot foundation model(RFM)을 위한 data flywheel 구축</span></li>
+    <li><span class="lang-en">R&amp;D on robotics data refinement technologies</span><span class="lang-ko">로보틱스 데이터 정제기술 연구개발</span></li>
+  </ul>
+</div>
+
+<div class="experience-item">
+  <div class="experience-header">
+    <div class="job-title">Specialist</div>
     <div class="company-info">LG Electronics, Seoul, South Korea</div>
-    <div class="date-range">March 2026 – Present</div>
+    <div class="date-range">March 2026 – August 2026</div>
   </div>
 
   <div class="project-section">
     <div class="project-title">
-      <span class="lang-en">Semantic Mapping Research</span><span class="lang-ko">Semantic Mapping 연구</span>
+      <span class="lang-en">Semantic Mapping for Vacuum Robots</span><span class="lang-ko">로봇청소기를 위한 Semantic Mapping</span>
     </div>
     <ul>
       <li>
-        <span class="lang-en">Semantic Mapping</span>
-        <span class="lang-ko">Semantic Mapping</span>
+        <span class="lang-en">Semantic mapping for vacuum robots</span>
+        <span class="lang-ko">로봇청소기를 위한 semantic mapping</span>
       </li>
     </ul>
     <div class="hashtag-container">
@@ -194,7 +206,7 @@ redirect_from:
   <div class="experience-header">
     <div class="job-title">Associate Engineer</div>
     <div class="company-info">LG Electronics, Seoul, South Korea</div>
-    <div class="date-range">February 2024 – Present</div>
+    <div class="date-range">February 2024 – February 2026</div>
   </div>
 
   <div class="project-section">
